@@ -5,6 +5,6 @@ Here you will read my process through the seminar for frontend-applications and 
 
 ## Table of content
 
-* [project setup](https://github.com/bommezijn/frontend-data/wiki/project-setup)
-* [frameworks](https://github.com/bommezijn/frontend-data/wiki/frameworks)
-* [journal](https://github.com/bommezijn/frontend-data/wiki/journal)
+* [project setup](https://github.com/bommezijn/frontend-applications/wiki/project-setup)
+* [frameworks](https://github.com/bommezijn/frontend-applications/wiki/frameworks)
+* [journal](https://github.com/bommezijn/frontend-applications/wiki/journal)
