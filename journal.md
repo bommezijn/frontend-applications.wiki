@@ -26,10 +26,20 @@ cd frontend-applications && rm -rf *
 yarn create next-app client && mkdir backend
 yarn init && yarn add npm-run-all
 ```
-With some extra work for setting up the [package.json scripts](https://github.com/bommezijn/frontend-applications/blob/f2a7d051bb6536aff1981ec253811f69399cc372/package.json#L13-L20)
+With some extra work for setting up the [package.json scripts](https://github.com/bommezijn/frontend-applications/blob/f2a7d051bb6536aff1981ec253811f69399cc372/package.json#L13-L20) for concurrent run-times.
 
-test permalink preview.
-https://github.com/bommezijn/frontend-applications/blob/f2a7d051bb6536aff1981ec253811f69399cc372/package.json#L13-L20
+```json
+...
+"scripts": {
+    "dev:backend": "cd backend && nodemon index.js",
+    "dev:client": "cd client && yarn run dev",
+    "dev": "run-p dev:*",
+    "lint:backend": "cd backend && yarn run lint",
+    "lint:client": "cd client && next lint",
+    "lint": "run-s lint:*"
+  },
+...
+```
 
 ## Day 2
 
