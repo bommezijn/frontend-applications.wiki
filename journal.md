@@ -2,6 +2,8 @@ My journey through the process of integrating a data visualisation in reactjs, s
 
 - [Week 1](#week-1)
   - [Day 1](#day-1)
+    - [Day 0](#day-0)
+    - [Day 1](#day-1-1)
   - [Day 2](#day-2)
   - [Day 3](#day-3)
   - [Day 4](#day-4)
@@ -16,15 +18,28 @@ My journey through the process of integrating a data visualisation in reactjs, s
 # Week 1
 
 ## Day 1
+### Day 0
+Setting up the application with a backend API, Nextjs TS and a workspace element from Yarn. Read more about it at [project-setup](./project-setup.md)
+### Day 1
+```bash
+cd frontend-applications && rm -rf *
+yarn create next-app client && mkdir backend
+yarn init && yarn add npm-run-all
+```
+With some extra work for setting up the [package.json scripts](https://github.com/bommezijn/frontend-applications/blob/f2a7d051bb6536aff1981ec253811f69399cc372/package.json#L13-L20)
+
+test permalink preview.
+https://github.com/bommezijn/frontend-applications/blob/f2a7d051bb6536aff1981ec253811f69399cc372/package.json#L13-L20
 
 ## Day 2
 
 ## Day 3
-
+Providing data context to the user with `useContext`
 ## Day 4
-
+`useMemo()` vs `useEffect()`
 ## Day 5
-
+Something about architecture of a proper react application.
+[Article about react architectures and directories](https://itnext.io/react-project-architecture-641da390ebe7)
 # Week 2
 
 ## Day 6
